@@ -33,7 +33,6 @@ Password: Welcome@12
 
 GIT link-https://github.build.ge.com/570002878/BackToBirth/edit/main/README.md
 
-GIT token- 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
 
 
 
@@ -1015,3 +1014,7 @@ BT : GEA0008935 - GE_VIM_Tcodes
 
 
 -₹53,076.75
+
+order id- 408-8303247-9910708
+tracking number- 514716837572
+Return  Shipping carrier- ATS
